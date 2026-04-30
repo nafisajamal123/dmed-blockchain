@@ -1,0 +1,107 @@
+.auth-dash-wrapper{
+    margin-top: 5rem;
+    background-image:url('https://wallpapers.com/images/featured/oco8w27tkw40cp90.jpg') ;
+    background-size: cover;
+}
+
+.get-details-patient{
+  margin-top: 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  background-color:rgb(0,0,0,0.4);
+  border-radius:1rem;
+  padding:20px;
+}
+
+.get-details-patient h4{
+  font-weight: 700;
+  margin-left: 4rem;
+}
+
+.get-details-patient button{
+    background: #1977cc;
+    border: 2px solid white;
+    padding: 0.5rem 1rem;
+    color: #fff;
+    transition: 0.4s;
+    border-radius: 1rem;
+}
+
+.get-details-patient button:hover{
+    background: #1c84e3;
+}
+
+.get-details-patient form{
+  margin-top: 1rem;
+  margin-left: 4rem;
+}
+
+.details{
+  margin-left: 4rem;
+  padding-top: 2rem;
+}
+
+.details li{
+  list-style: none;
+  font-size: 18px;
+  padding-top: 00.5rem;
+}
+
+.details li span{
+  font-weight: 600;
+}
+.details li img{
+  height: 10rem;
+  width: 15rem;
+}
+
+.license{
+  display: flex;
+  align-items: center;
+}
+
+.current-id{
+  margin-left: 4rem;
+}
+
+.auth-dash-wrapper {
+  min-height: 100vh; /* make sure it at least fills viewport */
+  padding-bottom: 150px; /* extra space above footer */
+  position: relative;
+  z-index: 1;
+}
+
+.get-details-patient {
+  background: rgba(0, 0, 0, 0.3); /* keep your style if needed */
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 10px;
+}
+
+
+
+
+/* existing CSS above ... */
+
+.get-details-patient {
+  background: rgba(0, 0, 0, 0.3); /* keep your style if needed */
+  padding: 20px;
+  margin-bottom: 30px;
+  border-radius: 10px;
+}
+
+/* ✅ Add this block at the end of Admin.css */
+#footer {
+  position: relative !important; /* ensure footer comes after content */
+  z-index: 2;
+}
+
+.auth-dash-wrapper {
+  padding-bottom: 10rem !important; /* leave space for footer */
+}
+
+body {
+  overflow-x: hidden;
+  overflow-y: auto;
+}

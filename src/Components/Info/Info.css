@@ -1,0 +1,21 @@
+#hero {
+  width: 100%;
+  height: 90vh;
+  margin-bottom: -200px;
+  z-index: -1;
+  background-image:url('https://wallpapers.com/images/featured/oco8w27tkw40cp90.jpg');
+}
+#hero h1 {
+  margin: 0;
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 56px;
+  text-transform: uppercase;
+  color: white;
+}
+#hero h3 {
+  color: white;
+  font-weight:bold;
+  margin: 10px 0 0 0;
+  font-size: 20px;
+}
